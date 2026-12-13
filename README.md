@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/social.png" alt="AurumDaemon — Server Panel banner" width="100%">
-</p>
-
 # AurumDaemon — Server Panel
 
 A browser panel for running bots, game servers and sites from a phone or a Linux box.
@@ -30,10 +26,6 @@ Login uses Discord OAuth2 with PKCE, and there are no passwords. The owner invit
 
 - Languages: TypeScript, Shell
 - Tools: Fastify, React, Vite, CodeMirror 6, SQLite (node:sqlite), Vitest, Playwright, Cloudflare Tunnel
-
-## Previews
-
-![AurumDaemon panel preview](previews/cover.webp)
 
 ## Notes
 
